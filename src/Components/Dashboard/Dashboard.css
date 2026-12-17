@@ -1,0 +1,537 @@
+.dashboard {
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.dashboard nav {
+    width: 100%;
+    height: 2rem;
+    padding-right: 5%;
+    padding-left: 5%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.dashboard nav h3 {
+    color: gray;
+}
+
+
+
+.dashboard .sidebar {
+    width: 300px;
+    min-height: 130vh;
+    background: var(--sidebar-color);
+    color: silver;
+
+}
+
+.dashboard .sidebar .logo {
+    width: 100%;
+    height: fit-content;
+    padding-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 2rem;
+
+}
+
+.dashboard .sidebar .sweetness {
+    color: pink;
+}
+
+.dashboard .sidebar .logo p {
+    max-width: 150px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: white;
+}
+
+.dashboard .sidebar .active-menu {
+    background: pink;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    color: black;
+}
+
+.dashboard .sidebar ul div {
+    width: 100%;
+    color: #f8f4ef;
+    display: grid;
+    place-content: center;
+    grid-template-columns: 10% 30%;
+    gap: 1rem;
+    margin-top: 2rem;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.dashboard .sidebar ul div:hover {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background: pink;
+    color: black;
+}
+
+.dashboard .sidebar ul div p {
+    flex: 90%;
+
+}
+
+.dashboard .sidebar ul div .icon {
+    flex: -10%;
+    font-size: 1.3rem;
+
+}
+
+
+.dashboard .sidebar .logout {
+
+    margin-top: 4rem;
+
+}
+
+.dashboard .main-area {
+    flex: 1;
+    min-height: 100vh;
+    background: white;
+
+}
+
+.dashboard .main-area header {
+    width: 100%;
+    height: 4rem;
+    background: white;
+    border-bottom: 2px solid rgba(220, 216, 216, 0.4);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 5%;
+    padding-right: 5%;
+
+
+}
+
+.dashboard .main-area header .menu-bars {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.dashboard .main-area header .menu-bars .icon {
+    cursor: pointer;
+}
+
+.dashboard .main-area header .header-icons {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.dashboard .main-area header h3 {
+    color: gray;
+}
+
+.dashboard .main-area header .bell-icon-box {
+    width: 150px;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard .main-area header .bell-icon-box .badge {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    width: 20px;
+    height: 20px;
+    background: red;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 0.8rem;
+}
+
+.dashboard .main-area header .mail-icon-box {
+    width: 150px;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard .main-area header .mail-icon-box .badge {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    width: 20px;
+    height: 20px;
+    background: red;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 0.8rem;
+}
+
+.dashboard .main-area header .icon {
+    font-size: 1.2rem;
+}
+
+.dashboard .main-area header .user-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 2px gray;
+}
+
+.dashboard .main-area header .admin-image {
+    width: 100%;
+    height: 100%;
+}
+
+.dashboard .main-area .analysis-card-wrapper {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+
+
+}
+
+.dashboard .main-area .analysis-card-wrapper .card {
+    width: 250px;
+    height: 170px;
+    background: white;
+    box-shadow: 2px 2px 2px rgba(172, 170, 170, 0.4);
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.analysis-card-wrapper .card1 {
+    border-left: 4px solid purple;
+}
+
+.analysis-card-wrapper .card2 {
+    border-left: 4px solid green;
+}
+
+.analysis-card-wrapper .card3 {
+    border-left: 4px solid deeppink;
+}
+
+.analysis-card-wrapper .card4 {
+    border-left: 4px solid gray;
+}
+
+.analysis-card-wrapper p {
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+.analysis-card-wrapper .card1-icon-box {
+    background: purple;
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.analysis-card-wrapper .card2-icon-box {
+    background: green;
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.analysis-card-wrapper .card3-icon-box {
+    background: deeppink;
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.analysis-card-wrapper .card4-icon-box {
+    background: gray;
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.chart-wrapper {
+    width: 100%;
+    min-height: 50vh;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background: white;
+    box-shadow: 0 0 1px rgba(221, 210, 210, 0.4);
+    padding-right: 5%;
+    padding-left: 5%;
+    padding-bottom: 1rem;
+
+}
+
+.chart-wrapper .linechart {
+    width: 50%;
+    height: 400px;
+    overflow-y: hidden;
+    position: relative;
+    padding-bottom: 1rem;
+
+}
+
+.chart-wrapper .linechart p {
+    font-weight: bold;
+    color: gray;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.chart-wrapper .linechart canvas {
+    width: 100% !important;
+    height: 400px !important;
+    padding-bottom: 4rem;
+}
+
+.chart-wrapper .barchart {
+    width: 50%;
+    height: 400px;
+    position: relative;
+    overflow-y: hidden;
+    padding-bottom: 1rem;
+}
+
+.chart-wrapper .barchart p {
+    color: gray;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.chart-wrapper .barchart canvas {
+    width: 100% !important;
+    height: 400px !important;
+    padding-bottom: 4rem;
+
+}
+
+
+
+/* Tablet Responsiveness*/
+
+
+@media(max-width:1100px) {
+    .dashboard {
+        max-width: 1100px;
+
+    }
+
+    .dashboard .main-area .analysis-card-wrapper {
+        display: grid;
+        grid-template-columns: 250px 250px;
+        gap: 2rem;
+    }
+
+    .dashboard .main-area .chart-wrapper {
+        flex-direction: column;
+    }
+
+    .dashboard .main-area .chart-wrapper div {
+        width: 100%;
+        margin-top: 2rem;
+
+    }
+}
+
+@media(max-width:900px) {
+    .dashboard {
+        max-width: 900px;
+
+    }
+
+    .dashboard .main-area {
+        background: darksalmon;
+    }
+
+    .dashboard .main-area .analysis-card-wrapper {
+        grid-template-columns: 1fr;
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .dashboard .main-area .analysis-card-wrapper .card {
+        width: 100%;
+        padding: 0.5rem;
+        text-align: center;
+    }
+
+    .dashboard .sidebar {
+        width: 150px;
+    }
+}
+
+
+
+
+@media(max-width:600px) {
+    .dashboard {
+        max-width: 600px;
+
+    }
+
+
+    .dashboard header .menu-bars .icon {
+        font-size: 1rem;
+    }
+
+    .dashboard header .header-icons {
+        gap: 0.5rem;
+    }
+
+    .dashboard header .header-icons .bell-icon-box {
+        width: 120px;
+        height: 100%;
+    }
+
+    .dashboard header .header-icons .bell-icon-box .icon {
+        font-size: 1rem;
+    }
+
+    .dashboard header .header-icons .bell-icon-box .badge {
+        top: 8px;
+        right: 14px;
+        width: 20px;
+        height: 20px;
+
+    }
+
+    .dashboard header .header-icons .mail-icon-box {
+        width: 120px;
+        height: 100%;
+    }
+
+    .dashboard header .header-icons .mail-icon-box .icon {
+        font-size: 1rem;
+    }
+
+    .dashboard header .header-icons .mail-icon-box .badge {
+        width: 20px;
+        height: 20px;
+        top: 8px;
+        right: 14px;
+    }
+
+
+    .dashboard .main-area header .user-image {
+        width: 30px;
+        height: 30px;
+        display: none;
+    }
+
+    .dashboard .main-area {
+        background: whitesmoke;
+    }
+
+    .dashboard .main-area .analysis-card-wrapper {
+        grid-template-columns: 1fr;
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .dashboard .main-area .analysis-card-wrapper .card {
+        width: 100%;
+    }
+
+    .dashboard .sidebar {
+        width: 150px;
+    }
+
+    .chart-wrapper .linechart p {
+        font-size: 0.6rem;
+        font-weight: normal;
+        margin-bottom: 1rem;
+    }
+
+    .chart-wrapper .barchart p {
+        font-size: 0.6rem;
+        font-weight: normal;
+        margin-bottom: 1rem;
+    }
+
+    .dashboard .sidebar .logo .image-logo {
+        width: 80px;
+    }
+
+    .dashboard .sidebar .logo p {
+        font-size: 0.6rem;
+    }
+
+
+    .dashboard .sidebar ul div {
+        display: flex;
+        align-items: center;
+    }
+
+    .dashboard .sidebar ul div p {
+        font-size: 0.9rem;
+
+
+    }
+
+    .dashboard .sidebar ul div .icon {
+        font-size: 2rem;
+        display: block;
+        margin-left: 1rem;
+    }
+}
